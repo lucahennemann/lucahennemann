@@ -1,8 +1,5 @@
 # Luca Hennemann
-
-## About Me
-- 19 Years Old
-- Working Student as a Software Engineer at Check24 Finance Systems
+Working Student as a Software Engineer at Check24 Finance Systems
 
 ## Projects
 - [PhoenixC2](https://github.com/PhoenixC2/PhoenixC2)
